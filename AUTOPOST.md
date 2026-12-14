@@ -57,6 +57,7 @@ Photos for posts live in the Google Drive folder **POWR post photos** (folder id
 - If the folder is empty or every photo was used in the last 12 posts, make a text-only post as before.
 - While Barre is on hold, skip `PHOTO-2025-09-03-17-51-01.jpg` (id `1x6IBLAv6aBrGv-zKAyUDlApNG0zeJFUq`): the door sign in its mirror lists Barre.
 - Also skip `PHOTO-2025-09-24-14-35-15 2.jpg` (id `143VKMJBYrk-J4AzxQf4ZFWvmyT_LZXLQ`) while Barre is on hold: its mirror shows the door sign with the class list.
+- Also skip `PHOTO-2025-09-03-17-51-02.jpg` (id `1GNAdF5tDkz9KFk42aQS3rp1K-zm85JIe`) for the same reason: its first mirror shows the door sign.
 - Download it to the scratchpad (never into the repo: originals are not published) and pass it to the render step. Look at the photo first: skip it if it is blurry, sideways, or shows a face that isn't clearly a studio/marketing shot, and pick the next one.
 - With a photo, use a photo design (`arch`, `overlay`, `split` or `bold`), and let the photo shape the post's angle where it fits.
 - Record it in `post.json`: `"photo": { "id": "<Drive file id>", "name": "<file name>" }`.
